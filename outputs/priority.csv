@@ -1,0 +1,118 @@
+brand,metric,first,second,first_pct,second_pct,gap_pp,p,holm_p,priority
+Merrill Lynch,Awareness,Gen Z,Baby Boomers,8.372093,66.8,-58.427907,2.3340458e-41,3.361026e-38,True
+Charles Schwab,Awareness,Gen Z,Baby Boomers,21.860465,72,-50.139535,6.9066528e-28,9.9386734e-25,True
+Fidelity Investments,Awareness,Gen Z,Baby Boomers,23.255814,72.8,-49.544186,2.4275099e-27,3.4907592e-24,True
+Cash App,Overall_net_preference,Gen Z,Baby Boomers,40,-4,44,2.0458606e-15,2.9133055e-12,True
+Merrill Lynch,Awareness,Gen Z,Gen X,8.372093,52.066116,-43.694023,1.5768535e-25,2.2659385e-22,True
+E-Trade,Awareness,Gen Z,Baby Boomers,13.953488,57.6,-43.646512,2.8540891e-23,4.0984719e-20,True
+Cash App,Conditional_net_preference,Gen Z,Baby Boomers,45.402299,1.986755,43.415544,9.9839112e-11,1.4107267e-07,True
+Cash App,Ever_used,Gen Z,Baby Boomers,62.790698,20,42.790698,2.419226e-21,3.4715893e-18,True
+Cash App,Current_use,Gen Z,Baby Boomers,54.883721,14.4,40.483721,1.1185131e-20,1.6017108e-17,True
+Cash App,Ever_used,Millennials,Baby Boomers,60.363636,20,40.363636,2.5362382e-21,3.6369655e-18,True
+TD Ameritrade,Awareness,Gen Z,Baby Boomers,18.604651,58,-39.395349,1.55764e-18,2.2258676e-15,True
+Charles Schwab,Awareness,Gen Z,Gen X,21.860465,59.917355,-38.05689,1.2162815e-16,1.7356338e-13,True
+Vanguard,Awareness,Gen Z,Baby Boomers,21.395349,59.2,-37.804651,8.7392079e-17,1.2479589e-13,True
+Chime,Ever_used,Gen Z,Baby Boomers,45.581395,8.4,37.181395,1.2837522e-20,1.8370493e-17,True
+Cash App,MOST,Gen Z,Baby Boomers,47.44186,10.8,36.64186,6.1506525e-19,8.7954331e-16,True
+Merrill Lynch,Awareness,Millennials,Baby Boomers,30.909091,66.8,-35.890909,1.9836912e-16,2.8287436e-13,True
+JP Morgan Chase,Awareness,Gen Z,Baby Boomers,36.27907,71.6,-35.32093,1.957194e-14,2.7850871e-11,True
+Chime,Ever_used,Millennials,Baby Boomers,43.272727,8.4,34.872727,9.0010463e-21,1.2898499e-17,True
+Fidelity Investments,Awareness,Gen Z,Gen X,23.255814,57.438017,-34.182203,7.5168799e-14,1.0673969e-10,True
+Cash App,Current_use,Millennials,Baby Boomers,47.272727,14.4,32.872727,2.0159965e-16,2.872795e-13,True
+E-Trade,Awareness,Gen Z,Gen X,13.953488,46.280992,-32.327503,2.9915313e-14,4.2509659e-11,True
+Ally,Awareness,Gen Z,Baby Boomers,27.44186,59.2,-31.75814,5.6875582e-12,8.05927e-09,True
+Wells Fargo Bank,Awareness,Gen Z,Baby Boomers,46.046512,77.6,-31.553488,2.337122e-12,3.314039e-09,True
+Chime,Conditional_net_preference,Gen Z,Baby Boomers,27.52809,-3.8461538,31.374244,2.0232926e-07,0.00028103535,True
+Bank of America,Conditional_net_preference,Gen Z,Baby Boomers,24.637681,-5.3921569,30.029838,3.1206248e-06,0.0042409291,True
+Cash App,Aware_preference_salience,Gen Z,Baby Boomers,59.195402,29.801325,29.394078,1.2836371e-07,0.00017881064,True
+American Express,Awareness,Gen Z,Baby Boomers,47.906977,76.8,-28.893023,1.2769751e-10,1.8030888e-07,True
+Cash App,Overall_net_preference,Gen Z,Gen X,40,11.157025,28.842975,1.0493401e-06,0.001440744,True
+Cash App,Conditional_net_preference,Gen Z,Gen X,45.402299,16.666667,28.735632,2.0645904e-05,0.027541637,True
+Chime,Overall_net_preference,Gen Z,Baby Boomers,21.860465,-6.8,28.660465,4.4526479e-08,6.2248018e-05,True
+Discover,Awareness,Gen Z,Baby Boomers,35.348837,63.2,-27.851163,2.2113309e-09,3.1113425e-06,True
+Fidelity Investments,Awareness,Gen Z,Millennials,23.255814,50.909091,-27.653277,3.1625072e-10,4.4591352e-07,True
+Chime,Current_use,Gen Z,Baby Boomers,33.953488,6.4,27.553488,2.4306066e-14,3.4563226e-11,True
+Charles Schwab,Awareness,Millennials,Baby Boomers,45.090909,72,-26.909091,4.5890503e-10,6.4613828e-07,True
+E-Trade,Awareness,Gen Z,Millennials,13.953488,40.363636,-26.410148,7.0970329e-11,1.0042302e-07,True
+PayPal,Overall_net_preference,Gen Z,Baby Boomers,49.302326,23.2,26.102326,1.8470181e-06,0.0025193327,True
+PayPal,Conditional_net_preference,Gen Z,Baby Boomers,51.515152,26.244344,25.270808,1.0763439e-05,0.014466062,True
+Visa,Overall_net_preference,Gen Z,Baby Boomers,17.674419,42.8,-25.125581,1.5816038e-07,0.00022015925,True
+Chime,Current_use,Millennials,Baby Boomers,31.272727,6.4,24.872727,1.2969647e-13,1.8403929e-10,True
+TD Ameritrade,Awareness,Millennials,Baby Boomers,33.454545,58,-24.545455,1.7416431e-08,2.4435253e-05,True
+JP Morgan Chase,Awareness,Gen Z,Gen X,36.27907,60.743802,-24.464732,2.2401225e-07,0.00031070499,True
+Visa,Conditional_net_preference,Gen Z,Baby Boomers,22.151899,46.363636,-24.211738,8.90179e-06,0.011999613,True
+Chime,Conditional_net_preference,Millennials,Baby Boomers,20.27027,-3.8461538,24.116424,1.2237909e-05,0.016411036,True
+Vanguard,Awareness,Gen Z,Gen X,21.395349,45.454545,-24.059197,7.5584979e-08,0.00010559222,True
+Wells Fargo Bank,Awareness,Gen Z,Gen X,46.046512,69.834711,-23.788199,2.6549898e-07,0.00036771609,True
+Mastercard,Overall_net_preference,Millennials,Baby Boomers,8.7272727,32.4,-23.672727,1.2294147e-07,0.00017138041,True
+Cash App,Ever_used,Gen X,Baby Boomers,43.38843,20,23.38843,2.5129641e-08,3.5231756e-05,True
+Charles Schwab,Awareness,Gen Z,Millennials,21.860465,45.090909,-23.230444,7.5784982e-08,0.00010579584,True
+Chime,MOST,Gen Z,Baby Boomers,31.627907,8.4,23.227907,1.5924212e-10,2.2469064e-07,True
+Chime,Ever_used,Gen X,Baby Boomers,31.404959,8.4,23.004959,8.4497732e-11,1.1947979e-07,True
+PayPal,Overall_net_preference,Millennials,Baby Boomers,46.181818,23.2,22.981818,8.4625086e-06,0.011415924,True
+Chime,Overall_net_preference,Millennials,Baby Boomers,16,-6.8,22.8,9.3856552e-07,0.001289589,True
+TD Ameritrade,Awareness,Gen Z,Gen X,18.604651,41.322314,-22.717663,1.7099301e-07,0.00023785128,True
+Merrill Lynch,Awareness,Gen Z,Millennials,8.372093,30.909091,-22.536998,3.8806805e-10,5.4678789e-07,True
+PayPal,MOST,Gen Z,Baby Boomers,53.488372,31.2,22.288372,1.3722429e-06,0.001875856,True
+Cash App,MOST,Gen Z,Gen X,47.44186,25.206612,22.235249,8.9073011e-07,0.0012247539,True
+Visa,MOST,Gen Z,Baby Boomers,22.325581,44.4,-22.074419,5.2292781e-07,0.00072268623,True
+PayPal,Ever_used,Gen Z,Baby Boomers,77.209302,55.2,22.009302,5.8605965e-07,0.00080817626,True
+Fidelity Investments,Awareness,Millennials,Baby Boomers,50.909091,72.8,-21.890909,2.8553436e-07,0.00039517955,True
+Cash App,Overall_net_preference,Millennials,Baby Boomers,17.818182,-4,21.818182,1.4600191e-05,0.019549656,True
+Capital One,Awareness,Gen Z,Baby Boomers,67.906977,89.6,-21.693023,8.4875706e-09,1.1925037e-05,True
+Bank of America,Overall_net_preference,Gen Z,Baby Boomers,14.418605,-6.8,21.218605,3.6109975e-05,0.047737387,True
+Merrill Lynch,Awareness,Millennials,Gen X,30.909091,52.066116,-21.157025,1.2026505e-06,0.0016488338,True
+JP Morgan Chase,Awareness,Millennials,Baby Boomers,50.545455,71.6,-21.054545,8.3336911e-07,0.0011467159,True
+Capital One,Ever_used,Gen Z,Baby Boomers,21.395349,42.4,-21.004651,1.6905476e-06,0.0023075975,True
+Cash App,Current_use,Gen Z,Gen X,54.883721,33.884298,20.999423,8.3867654e-06,0.011322133,True
+Capital One,Awareness,Millennials,Baby Boomers,68.727273,89.6,-20.872727,4.7632199e-09,6.6970872e-06,True
+Visa,Current_use,Gen Z,Baby Boomers,36.744186,57.6,-20.855814,7.7231688e-06,0.010434001,True
+PayPal,Ever_used,Millennials,Baby Boomers,76,55.2,20.8,5.6180903e-07,0.00077529646,True
+Mastercard,Overall_net_preference,Gen Z,Baby Boomers,11.627907,32.4,-20.772093,1.4668931e-05,0.019627029,True
+Cash App,Awareness,Gen Z,Baby Boomers,80.930233,60.4,20.530233,1.6151083e-06,0.0022062379,True
+Vanguard,Awareness,Millennials,Baby Boomers,38.909091,59.2,-20.290909,3.5599778e-06,0.0048344499,True
+Mastercard,Ever_used,Gen Z,Baby Boomers,36.27907,56.4,-20.12093,1.7407814e-05,0.02325684,True
+American Express,Awareness,Millennials,Baby Boomers,56.727273,76.8,-20.072727,1.3667731e-06,0.0018697455,True
+Cash App,Awareness,Millennials,Baby Boomers,80.363636,60.4,19.963636,5.1953467e-07,0.00071851645,True
+Cash App,MOST,Millennials,Baby Boomers,30.545455,10.8,19.745455,3.0442673e-08,4.2650185e-05,True
+PNC Bank,Awareness,Gen Z,Baby Boomers,33.488372,53.2,-19.711628,2.3765743e-05,0.031632203,True
+PayPal,MOST,Millennials,Baby Boomers,50.909091,31.2,19.709091,5.7285757e-06,0.0077622201,True
+PayPal,Current_use,Gen Z,Baby Boomers,68.837209,49.2,19.637209,2.1042845e-05,0.028050113,True
+Cash App,Current_use,Gen X,Baby Boomers,33.884298,14.4,19.484298,5.3035501e-07,0.00073242026,True
+Cash App,Ever_used,Gen Z,Gen X,62.790698,43.38843,19.402268,3.6341075e-05,0.04800656,True
+Discover,Awareness,Millennials,Baby Boomers,44,63.2,-19.2,1.1713482e-05,0.015719493,True
+Wells Fargo Bank,Awareness,Millennials,Baby Boomers,58.545455,77.6,-19.054545,2.9544678e-06,0.0040180763,True
+Fidelity Investments,Ever_used,Gen Z,Baby Boomers,6.5116279,25.2,-18.688372,3.6622265e-08,5.1271171e-05,True
+Mastercard,Current_use,Gen Z,Baby Boomers,24.186047,42.8,-18.613953,2.4416094e-05,0.032448989,True
+PayPal,Current_use,Millennials,Baby Boomers,67.636364,49.2,18.436364,1.9931616e-05,0.026608707,True
+Chime,Current_use,Gen X,Baby Boomers,24.793388,6.4,18.393388,9.9264459e-09,1.393673e-05,True
+Mastercard,MOST,Millennials,Baby Boomers,16.727273,34.8,-18.072727,2.1009385e-06,0.0028614782,True
+Coinbase,Overall_net_preference,Millennials,Baby Boomers,-3.6363636,-21.2,17.563636,2.349463e-06,0.0031976192,True
+Fidelity Investments,Overall_net_preference,Gen Z,Baby Boomers,-5.1162791,12.4,-17.516279,7.0910643e-07,0.00097714866,True
+Vanguard,Awareness,Gen Z,Millennials,21.395349,38.909091,-17.513742,3.472898e-05,0.04594644,True
+Bank of America,Awareness,Gen Z,Baby Boomers,64.186047,81.6,-17.413953,2.3809623e-05,0.031666799,True
+Chime,MOST,Millennials,Baby Boomers,25.454545,8.4,17.054545,2.3892907e-07,0.0003311557,True
+SoFi,Ever_used,Millennials,Baby Boomers,18.545455,1.6,16.945455,1.2712379e-11,1.8000729e-08,True
+Coinbase,Overall_net_preference,Gen Z,Baby Boomers,-5.1162791,-21.2,16.083721,3.0965394e-05,0.041077318,True
+Wells Fargo Bank,LEAST,Gen Z,Baby Boomers,8.8372093,24.4,-15.562791,7.3905907e-06,0.0099920786,True
+Chime,MOST,Gen X,Baby Boomers,23.553719,8.4,15.153719,3.8569716e-06,0.0052339105,True
+Binance,Awareness,Gen Z,Millennials,6.9767442,21.818182,-14.841438,3.9146731e-06,0.0053082967,True
+Vanguard,Overall_net_preference,Gen Z,Baby Boomers,-10.697674,4,-14.697674,2.3681505e-05,0.031543764,True
+Cash App,MOST,Gen X,Baby Boomers,25.206612,10.8,14.406612,3.3058595e-05,0.043802638,True
+Fidelity Investments,Ever_used,Gen Z,Gen X,6.5116279,20.661157,-14.149529,1.1323182e-05,0.015207034,True
+Binance,Awareness,Millennials,Baby Boomers,21.818182,8,13.818182,9.4985606e-06,0.012785063,True
+Ally,Overall_net_preference,Gen Z,Baby Boomers,-9.3023256,4.4,-13.702326,9.0397864e-06,0.012176592,True
+SoFi,Ever_used,Gen Z,Baby Boomers,14.883721,1.6,13.283721,3.7578117e-08,5.2571785e-05,True
+Fidelity Investments,MOST,Gen Z,Baby Boomers,2.7906977,16,-13.209302,7.174601e-07,0.00098794256,True
+Robinhood,Ever_used,Millennials,Baby Boomers,16,2.8,13.2,1.8631891e-07,0.00025898329,True
+Robinhood,Ever_used,Gen Z,Baby Boomers,15.348837,2.8,12.548837,1.3291141e-06,0.0018195573,True
+Discover,Ever_used,Gen Z,Baby Boomers,4.6511628,17.2,-12.548837,1.5415971e-05,0.020611153,True
+Ally,Overall_net_preference,Gen X,Baby Boomers,-7.8512397,4.4,-12.25124,7.3225093e-06,0.009907355,True
+Coinbase,Ever_used,Millennials,Baby Boomers,14.545455,2.8,11.745455,1.1324364e-06,0.0015537027,True
+Ally,Overall_net_preference,Millennials,Baby Boomers,-7.2727273,4.4,-11.672727,1.0428849e-05,0.014026802,True
+Charles Schwab,Ever_used,Gen Z,Baby Boomers,3.255814,14.8,-11.544186,1.2420077e-05,0.016642903,True
+Vanguard,Ever_used,Gen Z,Baby Boomers,2.3255814,13.6,-11.274419,6.4266451e-06,0.0087016774,True
+SoFi,Ever_used,Gen X,Baby Boomers,12.396694,1.6,10.796694,1.219702e-06,0.0016709917,True
+SoFi,Current_use,Millennials,Baby Boomers,11.272727,0.8,10.472727,2.027509e-07,0.00028141825,True
+Fidelity Investments,MOST,Gen Z,Gen X,2.7906977,13.22314,-10.432443,3.3853662e-05,0.044822248,True
+Vanguard,Ever_used,Gen Z,Millennials,2.3255814,12.363636,-10.038055,3.0955025e-05,0.041077318,True

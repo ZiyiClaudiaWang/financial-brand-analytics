@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.csv
+!inputs/counts.csv
+!outputs/priority.csv
+*.xlsx
+*.xlsm
+*.zip
+*.json
+.env*
+private/
