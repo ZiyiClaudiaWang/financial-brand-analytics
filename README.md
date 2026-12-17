@@ -42,6 +42,7 @@ The [notebooks](notebooks/) preserve Team 2’s analysis code with stored output
 
 | Notebook | Inputs | Purpose |
 |---|---|---|
+| Data_Review_and_Preparation | Original survey, open ends and first-pass field map | Audit responses and prepare the shared sample |
 | Brand_Landscape_Analysis | Prepared survey and open ends, variable dictionary, Phase 1 preparation workbook | Build brand metrics, tests and downstream features |
 | Regression_Complete | Respondent_Brand_Data.csv | Model Most Wanted with respondent-clustered uncertainty |
 | Regression_Extended_Five_Brand | Respondent_Brand_Data.csv | Fit separate models for five focus brands |
@@ -54,3 +55,7 @@ The pooled context model uses 14,400 eligible evaluations from 977 people. The r
 Columbia University QMSS · Intuify practicum · Team 2. Claudia Wang led the brand landscape analysis and coordinated the [dashboard](https://github.com/ZiyiClaudiaWang/financial-brand-explorer). Regression, segmentation, open-ended coding and recommendations were collaborative team work.
 
 This public version excludes survey microdata, transcripts, personal identifiers, internal documents and meeting materials. Keep private inputs and any notebook outputs out of Git. No redistribution license is granted here for client data or third-party materials.
+
+## Reuse
+
+The [MIT license](LICENSE) covers the standalone aggregate implementation and tests (`analyze.py` and `test_analysis.py`). Team notebooks and study data are outside that grant.
